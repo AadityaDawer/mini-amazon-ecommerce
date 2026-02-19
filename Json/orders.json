@@ -1,0 +1,22 @@
+[
+    {
+        "order_id": "O0001",
+        "username": "abcd",
+        "items": [
+            {
+                "product_id": "P1003",
+                "name": "Keyboard",
+                "quantity": 2,
+                "unit_price": 29.99
+            },
+            {
+                "product_id": "P1001",
+                "name": "USB Cable",
+                "quantity": 1,
+                "unit_price": 9.99
+            }
+        ],
+        "total": 69.97,
+        "timestamp": "2026-02-19 19:48:21"
+    }
+]
